@@ -1,0 +1,50 @@
+{
+  "python_beginner_fallback": {
+    "weeks": [
+      {"week": 1, "topics": ["Переменные и типы данных"], "subtopics": ["int", "float", "str", "bool"]},
+      {"week": 2, "topics": ["Условные конструкции"], "subtopics": ["if/elif/else", "логические операторы"]},
+      {"week": 3, "topics": ["Циклы"], "subtopics": ["for", "while", "break/continue"]},
+      {"week": 4, "topics": ["Списки и кортежи"], "subtopics": ["list", "tuple", "срезы"]},
+      {"week": 5, "topics": ["Словари и множества"], "subtopics": ["dict", "set"]},
+      {"week": 6, "topics": ["Функции"], "subtopics": ["def", "аргументы", "return"]},
+      {"week": 7, "topics": ["Работа со строками"], "subtopics": ["форматирование", "методы строк"]},
+      {"week": 8, "topics": ["Файлы и исключения"], "subtopics": ["try/except", "открытие файлов"]},
+      {"week": 9, "topics": ["ООП: классы и объекты"], "subtopics": ["атрибуты", "методы"]},
+      {"week": 10, "topics": ["Модули и пакеты"], "subtopics": ["import", "pip"]},
+      {"week": 11, "topics": ["Проект для портфолио"], "subtopics": ["планирование", "реализация"]},
+      {"week": 12, "topics": ["Подготовка к собеседованиям"], "subtopics": ["алгоритмы", "резюме"]}
+    ]
+  },
+  "javascript_beginner_fallback": {
+    "weeks": [
+      {"week": 1, "topics": ["Переменные и типы"], "subtopics": ["let", "const", "typeof"]},
+      {"week": 2, "topics": ["Условия и циклы"], "subtopics": ["if/else", "for", "while"]},
+      {"week": 3, "topics": ["Функции"], "subtopics": ["function", "arrow functions"]},
+      {"week": 4, "topics": ["Массивы и объекты"], "subtopics": ["map", "filter", "objects"]},
+      {"week": 5, "topics": ["DOM и события"], "subtopics": ["querySelector", "addEventListener"]},
+      {"week": 6, "topics": ["Асинхронность"], "subtopics": ["Promise", "async/await"]},
+      {"week": 7, "topics": ["Fetch API"], "subtopics": ["GET", "POST", "JSON"]},
+      {"week": 8, "topics": ["Модули ES6"], "subtopics": ["import", "export"]},
+      {"week": 9, "topics": ["Основы React/Vue"], "subtopics": ["компоненты", "props"]},
+      {"week": 10, "topics": ["Тестирование"], "subtopics": ["Jest", "unit-тесты"]},
+      {"week": 11, "topics": ["Проект для портфолио"], "subtopics": ["SPA", "API"]},
+      {"week": 12, "topics": ["Подготовка к собеседованиям"], "subtopics": ["JS вопросы", "резюме"]}
+    ]
+  },
+  "sql_beginner_fallback": {
+    "weeks": [
+      {"week": 1, "topics": ["SELECT и FROM"], "subtopics": ["базовые запросы"]},
+      {"week": 2, "topics": ["WHERE и фильтрация"], "subtopics": ["AND", "OR", "LIKE"]},
+      {"week": 3, "topics": ["Сортировка и лимиты"], "subtopics": ["ORDER BY", "LIMIT"]},
+      {"week": 4, "topics": ["Агрегатные функции"], "subtopics": ["COUNT", "SUM", "AVG"]},
+      {"week": 5, "topics": ["GROUP BY и HAVING"], "subtopics": ["группировка"]},
+      {"week": 6, "topics": ["JOIN"], "subtopics": ["INNER", "LEFT", "RIGHT"]},
+      {"week": 7, "topics": ["Подзапросы"], "subtopics": ["EXISTS", "IN"]},
+      {"week": 8, "topics": ["INSERT, UPDATE, DELETE"], "subtopics": ["DML"]},
+      {"week": 9, "topics": ["Индексы и оптимизация"], "subtopics": ["EXPLAIN"]},
+      {"week": 10, "topics": ["Транзакции"], "subtopics": ["COMMIT", "ROLLBACK"]},
+      {"week": 11, "topics": ["Проект: аналитика данных"], "subtopics": ["отчёты", "дашборд"]},
+      {"week": 12, "topics": ["Подготовка к собеседованиям"], "subtopics": ["SQL задачи"]}
+    ]
+  }
+}
